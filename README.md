@@ -9,7 +9,6 @@ backend/         API + business logic (auth, accounts, transactions, admin)
 frontend/        Web UI for customers and admins
 database/        Schema, stored procedures, seed data, migrations
 python-reports/  Reporting / analytics scripts (statements, audits, dashboards)
-README.md
 ```
 
 ## Components
@@ -27,10 +26,3 @@ Customer-facing web app for account management, transfers, and statements. Inclu
 
 ### `python-reports/`
 Standalone Python scripts that read the database to produce account statements, transaction audits, daily volume reports, and other analytics. Read-only — does not mutate banking data.
-
-## Status
-
-- [x] Part 1 — Database schema + stored procedures
-- [ ] Part 2 — Backend API
-- [ ] Part 3 — Frontend
-- [ ] Part 4 — Python reports
